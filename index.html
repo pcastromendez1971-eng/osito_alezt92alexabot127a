@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osito_alex67afzxb1</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #007BFF, #00C6FF);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 60%;
+    border-radius: 20px;
+    border: none;
+}
+
+.search-box button {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background: #0056b3;
+    color: white;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #0056b3;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 15px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.25);
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>Osito_alex67afzxb1</header>
+
+<button onclick="openBlank()">🔐 Abrir en about:blank</button>
+
+<!-- BUSCADOR -->
+<div class="search-box">
+<form action="https://duckduckgo.com/" method="GET">
+<input type="text" name="q" placeholder="Buscar...">
+<button>Buscar</button>
+</form>
+</div>
+
+<!-- JUEGOS -->
+<h2>🎮 Juegos</h2>
+<div class="container">
+
+<div class="card">
+<a href="https://www.crazygames.com/game/drift-hunters" target="_blank">
+🚗 Drift Hunters
+</a>
+</div>
+
+<div class="card">
+<a href="https://www.crazygames.com/game/slope" target="_blank">
+⚡ Slope
+</a>
+</div>
+
+<div class="card">
+<a href="https://www.crazygames.com/game/run-3" target="_blank">
+🏃 Run 3
+</a>
+</div>
+
+<div class="card">
+<a href="https://www.crazygames.com/game/1v1-lol" target="_blank">
+🔥 1v1.LOL
+</a>
+</div>
+
+</div>
+
+<!-- APPS -->
+<h2>📱 Apps</h2>
+<div class="container">
+
+<div class="card">
+<a href="https://www.tiktok.com" target="_blank">🎵 TikTok</a>
+</div>
+
+<div class="card">
+<a href="https://www.youtube.com" target="_blank">📺 YouTube</a>
+</div>
+
+<div class="card">
+<a href="https://chat.openai.com" target="_blank">🤖 ChatGPT</a>
+</div>
+
+<div class="card">
+<a href="https://soundcloud.com" target="_blank">🎧 SoundCloud</a>
+</div>
+
+<div class="card">
+<a href="https://open.spotify.com" target="_blank">🎶 Spotify</a>
+</div>
+
+</div>
+
+<script>
+function openBlank() {
+    let newTab = window.open('about:blank', '_blank');
+    let doc = newTab.document;
+
+    doc.write(`
+        <title>Google</title>
+        <style>body{margin:0}</style>
+        <iframe src="${window.location.href}" style="border:none;width:100vw;height:100vh;"></iframe>
+    `);
+
+    doc.close();
+}
+</script>
+
+</body>
+</html>
